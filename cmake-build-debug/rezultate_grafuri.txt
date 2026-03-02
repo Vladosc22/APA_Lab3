@@ -1,0 +1,4 @@
+Caz,Noduri,Muchii,Densitate,CostKruskal,CostPrim,IteratiiKruskal,IteratiiPrim
+Favorabil,100,99,0.020,5017,5017,755,298
+Mediu,100,2503,0.506,310,310,28540,5370
+Defavorabil,100,4950,1.000,153,153,60959,10331
